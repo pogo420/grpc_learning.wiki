@@ -23,4 +23,6 @@
    * client streaming.
    * bidirectional streaming.
 
-
+When grpc is best to use?
+* Micro services. 
+* APIs.
