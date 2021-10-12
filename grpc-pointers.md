@@ -8,7 +8,7 @@
 |topic|json|protol buffer|
 |---|---|---|
 |Memory foot print| JSONS have larger footprint, can turn into a bottle <br/> neck in network transfers| Protocol buffers being binary, it has less foot print|
-|Compute intensive| JSONS are more compute intensive due to following: <br/> schema less nature <br/> human readable so serialisation and de-serialisation has over head | Being binary and static schema it needs less compute. |  
+|Compute intensive| JSONS are more compute intensive due to following: <br/>1. Schema less nature <br/>2. Human readable so serialisation and de-serialisation has over head | Being binary and static schema it needs less compute. |  
 
 
 ## why grpc?
