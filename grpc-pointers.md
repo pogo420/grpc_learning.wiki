@@ -28,5 +28,5 @@
 * APIs.
 
 ## Few words on protocol buffer:
-* Protocol buffer is a message format and can be used with rest as well.
-* grpc uses protocol buffer explicitly.
+* Protocol buffer is a message format and can be used with `rest` as well.
+* `grpc` uses protocol buffer explicitly.
