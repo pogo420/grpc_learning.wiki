@@ -1,6 +1,6 @@
 ## What is grpc?
-* framework built over http2 and binary messages.
-* Unlike rest architectural style , which uses HTTP + JSON.
+* Framework built over `http2` and `protobuf` binary messages.
+* Unlike `rest` architectural style , which uses HTTP + JSON.
 * RPC is remote procedure call, client calls server methods like a local method/procedure calls.
 
 
