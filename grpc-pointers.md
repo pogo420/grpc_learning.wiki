@@ -23,6 +23,10 @@
    * client streaming.
    * bidirectional streaming.
 
-When grpc is best to use?
+## When grpc is best to use?
 * Micro services. 
 * APIs.
+
+## Few words on protocol buffer:
+* Protocol buffer is a message format and can be used with rest as well.
+* grpc uses protocol buffer explicitly.
